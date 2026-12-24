@@ -14,16 +14,21 @@
   <style>
     body { margin: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: -apple-system, Tahoma, sans-serif; color: #1B7A94; background: #fff; }
     img { width: 140px; }
+    p { padding: 0 24px; text-align: center; }
     a { color: #2091AF; margin-top: 16px; }
   </style>
 </head>
 <body>
   <img src="icon-512.png?v=2" alt="شعار مدارس المتقدمة – حي النهضة">
   <h2>إدارة النهضة</h2>
+  <p id="install" hidden>للتثبيت: زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».</p>
   <a id="go" href="https://script.google.com/macros/s/AKfycbwCh82mCvV_kuHLd1x2qG5NoXyh-pByPSZo5lDGPqDctNCgacPKs_lyMtUh9aqWKEza4Q/exec">فتح التطبيق</a>
   <script>
     // صفحة إطلاق: تحمل أيقونة المدرسة وتنقل مباشرة إلى تطبيق Apps Script
-    setTimeout(function () { location.href = document.getElementById('go').href; }, 300);
+    // مع ?install تبقى الصفحة مفتوحة لإضافتها إلى الشاشة الرئيسية
+    var standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+    if (/[?&]install\b/.test(location.search) && !standalone) document.getElementById('install').hidden = false;
+    else location.replace(document.getElementById('go').href);
   </script>
 </body>
 </html>

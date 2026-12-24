@@ -592,13 +592,13 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>6B1F0C52-3E0B-4B0E-9A53-7C5E0D1A48F1</string>
+			<string>423ADFC7-47A8-49E5-A2B2-CFCE3D8973D1</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>https://script.google.com/macros/s/AKfycbwCh82mCvV_kuHLd1x2qG5NoXyh-pByPSZo5lDGPqDctNCgacPKs_lyMtUh9aqWKEza4Q/exec</string>
+			<string>https://fahadalanzi1.github.io/nahda-app/app.html</string>
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
@@ -614,7 +614,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>C0D7A5B4-52C8-4D7B-8E0C-2F6B9D3A1E77</string>
+	<string>E5AEB8A4-D0FA-467A-8FD7-11D039724810</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>
